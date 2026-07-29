@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Let's Chat — EdgeWood Legacy</title>
+<meta name="description" content="Get in touch with EdgeWood Legacy to book a complimentary 15-minute conversation about coaching, speaking, or resources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" data-open="false">
+    <a class="nav__logo" href="index.html"><img src="https://images.squarespace-cdn.com/content/v1/6862b6b45d6ff356390b6024/b4e1d5d7-e4ad-4ce3-be57-649c54aa6ba8/Asset+11x.png?format=1500w" alt="EdgeWood Legacy"></a>
+    <ul class="nav__links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="coaching.html">Coaching</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="contact.html" class="btn btn--primary">Let's Chat</a>
+      <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- CONTACT -->
+<section class="section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h1>Let's chat.</h1>
+      <p class="lead">Whether you're curious about coaching, speaking, or just want to say hello, use the form or reach out directly. Every coaching relationship starts with a complimentary 15-minute conversation.</p>
+      <p style="margin-top:20px"><strong>Email</strong><br><a href="mailto:contact@edgewoodlegacy.net">contact@edgewoodlegacy.net</a></p>
+      <p><strong>Sessions</strong><br>Held over Zoom · weekly, bi-weekly, or monthly</p>
+    </div>
+    <form class="form" onsubmit="return false">
+      <div class="form-2">
+        <div class="field"><label>First name <span style="color:var(--clay)">*</span></label><input type="text" required></div>
+        <div class="field"><label>Last name <span style="color:var(--clay)">*</span></label><input type="text" required></div>
+      </div>
+      <div class="field"><label>Email <span style="color:var(--clay)">*</span></label><input type="email" required></div>
+      <div class="field">
+        <label>Reason for contact <span style="color:var(--clay)">*</span></label>
+        <select required>
+          <option value="" selected disabled>Select an option</option>
+          <option>Coaching inquiry</option>
+          <option>Speaking / events</option>
+          <option>Books &amp; resources</option>
+          <option>Partnership</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field"><label>Message <span style="color:var(--clay)">*</span></label><textarea required></textarea></div>
+      <button class="btn btn--primary" type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section newsletter">
+  <div class="container narrow">
+    <h2>Stay in touch</h2>
+    <p>Subscribe for news and updates. We respect your privacy.</p>
+    <form class="nform" onsubmit="return false">
+      <input type="email" placeholder="Email address" aria-label="Email address">
+      <button class="btn btn--primary" type="submit">Sign Up</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="font-family:'Fraunces',serif;font-size:1.5rem;color:#fff;letter-spacing:.02em">EdgeWood Legacy</div>
+        <p style="margin-top:12px;max-width:340px;color:#9fb0c1">Coaching, books, and resources for people carrying more than they planned to.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:contact@edgewoodlegacy.net">contact@edgewoodlegacy.net</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 EdgeWood Legacy. All rights reserved.</span>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.nav__toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    var n=b.closest('.nav');
+    n.dataset.open = n.dataset.open==='true' ? 'false' : 'true';
+  });
+});
+</script>
+</body>
+</html>
